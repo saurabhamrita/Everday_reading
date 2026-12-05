@@ -1,0 +1,191 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="q-U-hlSaxXfzhbIlxG1C">
+    <mxGraphModel dx="766" dy="454" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#6c8ebf;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=0;" value="DevOps Engineer" vertex="1">
+          <mxGeometry height="30" width="290" x="270" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#b85450;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=0;" value="Mudda humara kya hai?&lt;div&gt;Devops Engineer kya karta hai?&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="290" x="270" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#d79b00;fillColor=#ffe6cc;align=center;verticalAlign=middle;rounded=0;" value="Kishi bhi application ko sasta, sunder and tikaun roop se chalana" vertex="1">
+          <mxGeometry height="30" width="290" x="270" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#82b366;fillColor=#d5e8d4;align=center;verticalAlign=middle;rounded=0;" value="Application kaha chalti hai?&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="290" x="270" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#666666;fillColor=#f5f5f5;align=center;verticalAlign=middle;rounded=0;fontColor=#333333;" value="&lt;div&gt;Abhi application chalegi -- cloud pe&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="290" x="270" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-7" edge="1" parent="1" source="v6BZqzhQn3Ok1TRTNl-j-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="280" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-10" edge="1" parent="1" source="v6BZqzhQn3Ok1TRTNl-j-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="v6BZqzhQn3Ok1TRTNl-j-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-11" edge="1" parent="1" source="v6BZqzhQn3Ok1TRTNl-j-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="520" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-15" edge="1" parent="1" source="v6BZqzhQn3Ok1TRTNl-j-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="v6BZqzhQn3Ok1TRTNl-j-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-16" edge="1" parent="1" source="v6BZqzhQn3Ok1TRTNl-j-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="v6BZqzhQn3Ok1TRTNl-j-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#d6b656;fillColor=#fff2cc;align=center;verticalAlign=middle;rounded=0;" value="&lt;div&gt;Clould me kaun se clod pe?&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="290" x="270" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#6c8ebf;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=0;" value="Azure" vertex="1">
+          <mxGeometry height="30" width="60" x="250" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#6c8ebf;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=0;" value="AWS" vertex="1">
+          <mxGeometry height="30" width="60" x="365" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#6c8ebf;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=0;" value="Allibabaa" vertex="1">
+          <mxGeometry height="30" width="60" x="490" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#6c8ebf;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=0;" value="Oracle" vertex="1">
+          <mxGeometry height="30" width="60" x="580" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#6c8ebf;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=0;" value="GCP" vertex="1">
+          <mxGeometry height="30" width="60" x="670" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#6c8ebf;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=0;" value="onprem" vertex="1">
+          <mxGeometry height="30" width="60" x="420" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-19" edge="1" parent="1" source="v6BZqzhQn3Ok1TRTNl-j-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="290" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-22" edge="1" parent="1" source="v6BZqzhQn3Ok1TRTNl-j-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#b85450;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=0;" value="Cloud" vertex="1">
+          <mxGeometry height="45" width="125" x="385" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#b85450;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=0;" value="Private cloud" vertex="1">
+          <mxGeometry height="45" width="125" x="240" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#b85450;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=0;" value="Public cloud" vertex="1">
+          <mxGeometry height="45" width="125" x="530" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-26" edge="1" parent="1" source="v6BZqzhQn3Ok1TRTNl-j-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.416;entryY=0.104;entryDx=0;entryDy=0;entryPerimeter=0;" target="v6BZqzhQn3Ok1TRTNl-j-27">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="540" y="940" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#d6b656;fillColor=#fff2cc;align=center;verticalAlign=middle;rounded=0;" value="Resource banaane to tarike" vertex="1">
+          <mxGeometry height="45" width="125" x="387.5" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#B09500;fillColor=#e3c800;align=center;verticalAlign=middle;rounded=0;fontColor=#000000;" value="Manually" vertex="1">
+          <mxGeometry height="45" width="125" x="300" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-25" edge="1" parent="1" source="v6BZqzhQn3Ok1TRTNl-j-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.587;entryY=0.044;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="v6BZqzhQn3Ok1TRTNl-j-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#BD7000;fillColor=#f0a30a;align=center;verticalAlign=middle;rounded=0;fontColor=#000000;" value="Automation IAC, Terraform, Bicep" vertex="1">
+          <mxGeometry height="45" width="125" x="490" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#d6b656;fillColor=#fff2cc;align=center;verticalAlign=middle;rounded=0;" value="Resource banaane ke kya requirements hai?" vertex="1">
+          <mxGeometry height="45" width="265" x="330" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-31" edge="1" parent="1" source="v6BZqzhQn3Ok1TRTNl-j-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="v6BZqzhQn3Ok1TRTNl-j-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#d6b656;fillColor=#fff2cc;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Azure Hierarchy&lt;/b&gt;" vertex="1">
+          <mxGeometry height="45" width="265" x="280" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-32" edge="1" parent="1" source="v6BZqzhQn3Ok1TRTNl-j-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="412.5" y="1240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-30" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#432D57;fillColor=#76608a;align=center;verticalAlign=middle;rounded=0;fontColor=#ffffff;" value="Tanent ID" vertex="1">
+          <mxGeometry height="45" width="265" x="280" y="1150" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-35" edge="1" parent="1" source="v6BZqzhQn3Ok1TRTNl-j-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="v6BZqzhQn3Ok1TRTNl-j-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-33" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#BD7000;fillColor=#f0a30a;align=center;verticalAlign=middle;rounded=0;fontColor=#000000;" value="Management group" vertex="1">
+          <mxGeometry height="45" width="265" x="280" y="1240" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-37" edge="1" parent="1" source="v6BZqzhQn3Ok1TRTNl-j-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="v6BZqzhQn3Ok1TRTNl-j-36">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-34" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#ae4132;fillColor=#fad9d5;align=center;verticalAlign=middle;rounded=0;" value="Subscription" vertex="1">
+          <mxGeometry height="45" width="265" x="280" y="1330" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-39" edge="1" parent="1" source="v6BZqzhQn3Ok1TRTNl-j-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="v6BZqzhQn3Ok1TRTNl-j-38">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-36" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#10739e;fillColor=#b1ddf0;align=center;verticalAlign=middle;rounded=0;" value="Resource group" vertex="1">
+          <mxGeometry height="45" width="265" x="280" y="1410" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#56517e;fillColor=#d0cee2;align=center;verticalAlign=middle;rounded=0;" value="Resources" vertex="1">
+          <mxGeometry height="45" width="265" x="280" y="1500" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-41" edge="1" parent="1" source="v6BZqzhQn3Ok1TRTNl-j-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="402.5" y="1720" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-40" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#10739e;fillColor=#b1ddf0;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Resource group&lt;/b&gt;" vertex="1">
+          <mxGeometry height="45" width="265" x="270" y="1620" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-42" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#10739e;fillColor=#b1ddf0;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Resource group is logical container where we holds all the cloud resources&lt;/b&gt;" vertex="1">
+          <mxGeometry height="45" width="265" x="270" y="1720" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-44" edge="1" parent="1" source="v6BZqzhQn3Ok1TRTNl-j-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="270" y="1930" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-43" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#10739e;fillColor=#b1ddf0;align=center;verticalAlign=middle;rounded=0;" value="Resource ko automation se banae ke do tarike kya hain?" vertex="1">
+          <mxGeometry height="45" width="265" x="270" y="1800" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-50" edge="1" parent="1" source="v6BZqzhQn3Ok1TRTNl-j-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="v6BZqzhQn3Ok1TRTNl-j-48">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-45" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#56517e;fillColor=#d0cee2;align=center;verticalAlign=middle;rounded=0;" value="Imperative" vertex="1">
+          <mxGeometry height="45" width="180" x="190" y="1930" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-51" edge="1" parent="1" source="v6BZqzhQn3Ok1TRTNl-j-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="v6BZqzhQn3Ok1TRTNl-j-49">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-46" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#23445d;fillColor=#bac8d3;align=center;verticalAlign=middle;rounded=0;" value="Declearitive" vertex="1">
+          <mxGeometry height="45" width="180" x="450" y="1930" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-47" edge="1" parent="1" source="v6BZqzhQn3Ok1TRTNl-j-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.589;entryY=0.03;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="v6BZqzhQn3Ok1TRTNl-j-46">
+          <mxGeometry relative="1" x="0.009" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-48" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#d6b656;fillColor=#fff2cc;align=center;verticalAlign=middle;rounded=0;gradientColor=#ffd966;" value="Setp by step" vertex="1">
+          <mxGeometry height="45" width="180" x="190" y="2000" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-49" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#b85450;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=0;gradientColor=#ea6b66;" value="Fully automation" vertex="1">
+          <mxGeometry height="45" width="180" x="450" y="2000" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-52" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#d6b656;fillColor=#fff2cc;align=center;verticalAlign=middle;rounded=0;gradientColor=#ffd966;" value="Toll install karne ka tarika" vertex="1">
+          <mxGeometry height="45" width="180" x="335" y="2080" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-55" edge="1" parent="1" source="v6BZqzhQn3Ok1TRTNl-j-53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="v6BZqzhQn3Ok1TRTNl-j-54">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-53" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#d6b656;fillColor=#fff2cc;align=center;verticalAlign=middle;rounded=0;gradientColor=#ffd966;" value="Download Azure Cli and terraform .exe" vertex="1">
+          <mxGeometry height="45" width="280" x="330" y="2160" as="geometry" />
+        </mxCell>
+        <mxCell id="v6BZqzhQn3Ok1TRTNl-j-54" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#d6b656;fillColor=#fff2cc;align=center;verticalAlign=middle;rounded=0;gradientColor=#ffd966;" value="Computer ke Environment variable me us file to dal denge" vertex="1">
+          <mxGeometry height="45" width="280" x="330" y="2240" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
