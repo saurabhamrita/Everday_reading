@@ -4,6 +4,9 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="TyJM_T7eCmw-ISsvTC3V-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="120" width="220" x="400" y="4640" as="geometry" />
+        </mxCell>
         <mxCell id="v6BZqzhQn3Ok1TRTNl-j-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#6c8ebf;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=0;" value="DevOps Engineer" vertex="1">
           <mxGeometry height="30" width="290" x="270" y="100" as="geometry" />
         </mxCell>
@@ -294,6 +297,60 @@
         </mxCell>
         <mxCell id="rmkjteQWLv-ODsNpXmFW-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#6c8ebf;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=0;" value="Data block" vertex="1">
           <mxGeometry height="30" width="130" x="440" y="4040" as="geometry" />
+        </mxCell>
+        <mxCell id="TyJM_T7eCmw-ISsvTC3V-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#6c8ebf;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=0;" value="Feature block" vertex="1">
+          <mxGeometry height="30" width="130" x="445" y="4100" as="geometry" />
+        </mxCell>
+        <mxCell id="TyJM_T7eCmw-ISsvTC3V-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#6c8ebf;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=0;" value="module block" vertex="1">
+          <mxGeometry height="30" width="130" x="445" y="4160" as="geometry" />
+        </mxCell>
+        <mxCell id="TyJM_T7eCmw-ISsvTC3V-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#6c8ebf;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=0;" value="lifecycle block" vertex="1">
+          <mxGeometry height="30" width="130" x="445" y="4210" as="geometry" />
+        </mxCell>
+        <mxCell id="TyJM_T7eCmw-ISsvTC3V-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#6c8ebf;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=0;" value="Local block" vertex="1">
+          <mxGeometry height="30" width="130" x="445" y="4260" as="geometry" />
+        </mxCell>
+        <mxCell id="TyJM_T7eCmw-ISsvTC3V-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#6c8ebf;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=0;" value="Mudda kya hai --&amp;nbsp; VM create karna" vertex="1">
+          <mxGeometry height="30" width="270" x="375" y="4380" as="geometry" />
+        </mxCell>
+        <mxCell id="TyJM_T7eCmw-ISsvTC3V-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#6c8ebf;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=0;" value="Kaun kaun sa resource need hai?" vertex="1">
+          <mxGeometry height="30" width="270" x="375" y="4430" as="geometry" />
+        </mxCell>
+        <mxCell id="TyJM_T7eCmw-ISsvTC3V-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="" vertex="1">
+          <mxGeometry height="350" width="620" x="200" y="4510" as="geometry" />
+        </mxCell>
+        <mxCell id="TyJM_T7eCmw-ISsvTC3V-8" parent="1" style="image;sketch=0;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/mscae/ResourceGroup.svg;points=[[0.499,0,0],[0.5,1,0],[0.003,0.502,0],[0.998,0.5,0],[0.967,0.11,0],[0.967,0.89,0],[0.033,0.89,0],[0.03,0.113,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="40" width="50" x="180" y="4490" as="geometry" />
+        </mxCell>
+        <mxCell id="TyJM_T7eCmw-ISsvTC3V-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="" vertex="1">
+          <mxGeometry height="280" width="530" x="250" y="4550" as="geometry" />
+        </mxCell>
+        <mxCell id="TyJM_T7eCmw-ISsvTC3V-10" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/networking/Virtual_Networks.svg;points=[[0.5,0,0],[0.5,1,0],[0,0.498,0],[1,0.498,0],[0.722,0.005,0],[0.712,0.999,0],[0.288,0.999,0],[0.283,0.001,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="40" width="67" x="220" y="4530" as="geometry" />
+        </mxCell>
+        <mxCell id="TyJM_T7eCmw-ISsvTC3V-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="" vertex="1">
+          <mxGeometry height="190" width="450" x="280" y="4600" as="geometry" />
+        </mxCell>
+        <mxCell id="TyJM_T7eCmw-ISsvTC3V-11" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/networking/Subnet.svg;points=[[0.5,0,0],[0.5,1,0],[0,0.498,0],[1,0.498,0],[0.717,0.001,0],[0.712,0.999,0],[0.288,0.999,0],[0.283,0.001,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="40.72" width="68" x="252" y="4580" as="geometry" />
+        </mxCell>
+        <mxCell id="TyJM_T7eCmw-ISsvTC3V-15" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/general/Subscriptions.svg;points=[[0.498,0.003,0],[0.502,0.998,0],[0.22,0.5,0],[0.78,0.5,0],[0.979,0.258,0],[0.657,0.91,0],[0.343,0.91,0],[0.025,0.253,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="71" width="44" x="800" y="4480" as="geometry" />
+        </mxCell>
+        <mxCell id="TyJM_T7eCmw-ISsvTC3V-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="" vertex="1">
+          <mxGeometry height="120" width="320" x="340" y="4640" as="geometry" />
+        </mxCell>
+        <mxCell id="TyJM_T7eCmw-ISsvTC3V-19" parent="1" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#505050;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;outlineConnect=0;align=center;shape=mxgraph.office.devices.nic;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="38" width="57" x="318" y="4630" as="geometry" />
+        </mxCell>
+        <mxCell id="TyJM_T7eCmw-ISsvTC3V-20" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/compute/Automanaged_VM.svg;points=[[0.5,0,0],[0.5,1,0],[0.005,0.5,0],[0.995,0.5,0],[0.982,0.006,0],[0.747,1,0],[0.253,1,0],[0.018,0.006,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="62" width="68" x="476" y="4680" as="geometry" />
+        </mxCell>
+        <mxCell id="TyJM_T7eCmw-ISsvTC3V-21" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/networking/Network_Security_Groups.svg;points=[[0.5,0,0],[0.5,1,0],[0.003,0.5,0],[0.997,0.5,0],[0.99,0.125,0],[0.86,0.752,0],[0.149,0.762,0],[0.01,0.125,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="53.43" width="44" x="630" y="4621" as="geometry" />
+        </mxCell>
+        <mxCell id="TyJM_T7eCmw-ISsvTC3V-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Need to read about NSG &amp;amp; NIC,VNET,SUBNET, PRIVATE &amp;amp; PUBLIC sunet" vertex="1">
+          <mxGeometry height="60" width="207" x="445" y="4880" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
